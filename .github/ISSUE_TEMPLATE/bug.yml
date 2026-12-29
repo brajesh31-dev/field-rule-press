@@ -1,0 +1,17 @@
+name: Specimen behavior issue
+description: Report reproducible fictional form behavior
+title: "[Proof] "
+body:
+  - type: textarea
+    id: state
+    attributes:
+      label: Fictional specimen selections and viewport
+      description: No personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected versus actual state and receipt
+    validations:
+      required: true
