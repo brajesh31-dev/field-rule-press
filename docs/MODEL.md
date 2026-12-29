@@ -1,0 +1,5 @@
+# Finite specimen model
+
+The state is a record {stock, finish, count, tone, fold}. Allowed enumerations: cotton/vellum, ink/foil, count integer1–8, blank/copper/silver, flat/folded. The model returns domain error keys first; for complete in-domain states it returns all applicable conditional keys. An independent oracle constructs accepted states without replicating model predicates: for ink, each stock admits eight flat and four folded counts, blank tone. For foil, cotton only admits four flat and two folded counts for each of two tones. Total36 of192. Invalid presets are intentional.
+
+The pure change operation copies state and clears tone when switching to ink. Apply never changes state on invalid or unchanged drafts. Receipt fields are in fixed order. Geometry is indexed by applied count; x=16+80(i mod4), y=22+91 floor(i/4), each card70×78. Fold markers are present exactly when applied fold is folded. Stock and tone drive fills. This is an invented finite form exercise, not material specifications.
