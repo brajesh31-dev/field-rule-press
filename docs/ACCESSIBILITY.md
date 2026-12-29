@@ -1,0 +1,3 @@
+# Accessibility
+
+All five native controls have explicit labels, number bounds and descriptions of their own errors. Inactive foil tone is disabled and cleared. Required tone becomes enabled only under foil. The model-backed custom validity, aria-invalid and text notices agree for in-domain states. Apply rejects invalid drafts, focuses the error summary, and each linked issue directs focus to its native control. Status announces transaction outcomes. Keyboard remains native, visible focus has a contrasting outline, every button is labeled, and color-coded SVG data has an adjacent literal receipt. The fixture checks keyboard, touch and responsive width; this is not a claim of complete assistive-technology conformance.
