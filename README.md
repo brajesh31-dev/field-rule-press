@@ -2,7 +2,7 @@
 
 ![Original registration proof](site/art/cover.svg)
 
-An original fictional editorial form-design studio, with a functioning local-only native conditional validation workbench. Explore **five specimen fields and four invented rules** without any real order or personal information. See [the live site](https://brajesh31-dev.github.io/field-rule-press/) once hosted verification and deployment finish.
+An original fictional editorial form-design studio, with a functioning local-only native conditional validation workbench. Explore **five specimen fields and four invented rules** without any real order or personal information. See [the live site](https://brajesh31-dev.github.io/field-rule-press/) now that hosted verification and deployment have passed.
 
 ## Contents
 
@@ -67,7 +67,7 @@ The repository is private only in its package.json sense (not a registry distrib
 
 ## Verification
 
-See [testing](docs/TESTING.md) and [model](docs/MODEL.md). Node tests enumerate the full 192 valid-domain input space with an independent accepted-set construction, verify exact conflicts and malformed values, and verify change semantics. Hosted browser fixture visits the actual home route and native link, tests eight width/motion journeys, actual proof coordinates and fills, conditional disabled and required properties, native checkValidity, invalid summary focus, draft isolation, history, presets, even-folded marks, empty and out-of-range number, undo/reset, keyboard and touch, strict page width, 404, request locality and page errors. The pinned Pages workflow deploys only after verification. CodeQL analyzes JavaScript and workflows with the documented full JavaScript extraction setting. Actual hosted run outcomes must be recorded only after they pass.
+See [testing](docs/TESTING.md) and [model](docs/MODEL.md). Node tests enumerate the full 192 valid-domain input space with an independent accepted-set construction, verify exact conflicts and malformed values, and verify change semantics. Hosted browser fixture visits the actual home route and native link, tests eight width/motion journeys, actual proof coordinates and fills, conditional disabled and required properties, native checkValidity, invalid summary focus, draft isolation, history, presets, even-folded marks, empty and out-of-range number, undo/reset, keyboard and touch, strict page width, 404, request locality and page errors. The pinned Pages workflow deploys only after verification. CodeQL analyzes JavaScript and workflows with the documented full JavaScript extraction setting. Actual hosted results are documented below.
 
 ## Accessibility and privacy
 
@@ -83,3 +83,9 @@ Everything in the specimen system is original fictional study material. No real 
 ## Project files
 
 [Design](docs/DESIGN.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md) · [Model](docs/MODEL.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Notice](NOTICE.md)
+
+## Verified live checkpoint — 2026-12-29
+
+[Source commit ddf8905](https://github.com/brajesh31-dev/field-rule-press/commit/ddf89058b0ee56dc89ee208f33472a8627fe77fd) matched all 33 frozen files (46,387 bytes). [Pages verify and deploy](https://github.com/brajesh31-dev/field-rule-press/actions/runs/52589287995) and [CodeQL](https://github.com/brajesh31-dev/field-rule-press/actions/runs/52589287982) succeeded. Hosted Node passed all three model tests; the hosted Chromium test exited successfully after eight width/motion journeys. CodeQL reported 4/4 JavaScript, 2/2 Actions and 2/2 extracted HTML files; both analysis jobs uploaded results. Separately, the uploaded model was verified against a constructive accepted-set and exact error-key oracle: 192 in-domain tuples, exactly 36 accepted, and 979 assertions including immutability, conditional tone clearing, receipts and malformed values.
+
+Direct live verification observed initial cotton / ink / 2 / no foil / flat with two actual specimens at x16 and x96, y22; tone was disabled and not required. The four-conflict preset produced actual invalid stock, count, tone and fold fields with four linked messages. Applying it focused the error summary and preserved the original SVG/history. The tone error link focused the actual native tone select. Copper proof produced four real foil strips, fill #a45137, and four specimens at x16,96,176,256. Selecting folded added four fold lines at x51,131,211,291. Switching draft finish to ink cleared and disabled tone. Count 0 was natively invalid, summarized, and left the applied folded proof intact. Undo restored the flat copper proof; Reset restored the opening state. Odd folded count showed exactly one fold error. Four canonical pages and custom 404 rendered, all four displayed original images loaded, and no page-origin console error or tested horizontal overflow. About, homepage, 16 topics, Discussions and main-only were verified; zero displayed code, dependency, malware and secret alerts, and no open PRs/issues at this checkpoint. This local fictional exercise is not a server-side security boundary, accessibility certification, actual printing recommendation or real order service.
